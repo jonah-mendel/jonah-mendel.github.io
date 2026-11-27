@@ -24,7 +24,7 @@ My research interests are in S-arithmetic groups, profinite groups, and hyperbol
 
 My email is jm316 at rice dot edu.
 
-You can find my CV [here]({{ '/assets/pdf/jonah-g-mendel-cv.pdf' | relative_url }}).
+You can find my CV [here]({{ '/assets/pdf/jonah-g-mendel-cv.pdf' | relative_url }}) and my code on [GitHub](https://github.com/jonah-mendel).
 
 ## Papers
 
