@@ -4,6 +4,11 @@ title: home
 permalink: /
 subtitle:
 
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false # crops the image to make it circular
+
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
@@ -28,4 +33,5 @@ You can find my CV [here]({{ '/assets/pdf/jonah-g-mendel-cv.pdf' | relative_url 
 
 ## Papers
 
+- Non-archimedean uniformization of fake quadrics, with Alina Vdovina. Preprint. [arXiv:2611.37261](https://arxiv.org/abs/2611.37261).
 - S-arithmetic groups acting simply transitively on products of Bruhat-Tits trees, with Jiahui Yu. Preprint. [arXiv:2305.04448](https://arxiv.org/abs/2305.04448).
