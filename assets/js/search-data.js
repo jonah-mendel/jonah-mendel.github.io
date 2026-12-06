@@ -11,14 +11,14 @@ ninja.data = [{
     },
   },{id: "nav-teaching",
           title: "teaching",
-          description: "Teaching experience.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
         },{id: "nav-talks",
           title: "talks",
-          description: "Conference and seminar talks.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/talks/";
