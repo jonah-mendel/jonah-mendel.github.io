@@ -19,4 +19,4 @@ nav_order: 3
 
 ## Miscellaneous
 
-- Program in Mathematics for Young Scientists (PROMYS), Counselor, Summer 2023. Mentored high school students in number theory, graded daily problem sets, and gave talks on number theory, hyperbolic geometry, and the aperiodic monotile.
+- Program in Mathematics for Young Scientists (PROMYS), Counselor, Summer 2023. Mentored high school students in number theory, graded daily problem sets, and gave talks on number theory, hyperbolic geometry, and the aperiodic monotile. I also designed the annual t-shirt!
