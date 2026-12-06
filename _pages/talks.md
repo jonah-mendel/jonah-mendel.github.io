@@ -2,7 +2,7 @@
 layout: page
 permalink: /talks/
 title: talks
-description: Conference and seminar talks.
+heading: Talks
 nav: true
 nav_order: 4
 ---

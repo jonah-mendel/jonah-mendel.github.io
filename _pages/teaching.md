@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Teaching experience.
+heading: Teaching
 nav: true
 nav_order: 3
 ---
